@@ -1,0 +1,2 @@
+# servidor
+mine2025
